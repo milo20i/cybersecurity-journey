@@ -1,98 +1,95 @@
 # 🛡️ Cybersecurity Journey
-A hands-on cybersecurity learning journey focused on offensive security, defensive security, networking, SOC operations and practical security labs.
-## 🏆 Achievements
 
-### TryHackMe – Defensive Toolsmith
+Welcome to my **Cybersecurity Journey** repository!
 
-Earned the **Defensive Toolsmith** badge on TryHackMe after completing hands-on defensive security labs and practical exercises.
+This repository documents my continuous learning and hands-on practice in **Cybersecurity, Network Security, SOC Operations and Offensive Security**.
 
-The path helped me strengthen my understanding of:
+My goal is to develop practical technical skills through cybersecurity labs, security investigations, networking exercises and personal projects.
 
-- 🔎 Log analysis
-- 🛡️ Defensive security
-- 🚨 Threat detection
-- 🌐 Network analysis
-- 📊 Security monitoring
-- 🖥️ Windows/Linux security tools
-- 🔍 Investigation techniques
-  ## 🧪 TryHackMe Labs
+## 🎓 Certifications & Learning
 
-### Web Security
+- Cisco CyberOps Associate
+- Cisco Junior Cybersecurity Analyst Career Path
+- Cisco Networking Technician Career Path
+- Cisco Linux Essentials
+- Cisco CCNA: Introduction to Networks
+- TryHackMe – Hands-on cybersecurity training
+- Currently studying Cisco Networking Academy – Cybersecurity Defense Analyst with Splunk
 
-| Room | Topics |
-|---|---|
-| [Content Discovery](./tryhackme/content-discovery/) | Directory enumeration, attack surface discovery |
-| [Subdomain Enumeration](./tryhackme/subdomain-enumeration/) | Subdomain discovery, reconnaissance |
-| [Authentication Bypass](./tryhackme/authentication-bypass/) | Authentication flaws, access control |
-| [IDOR](./tryhackme/idor/) | Broken access control, parameter manipulation |
+## 🧪 TryHackMe – Hands-on Labs
 
-### Defensive Security
+### 🔎 Network Reconnaissance & Nmap
 
-| Room | Topics |
-|---|---|
-| [Investigating with ELK](./tryhackme/investigating-with-elk/) | Log analysis, SIEM, Kibana, investigation |
-## 🔧 Skills & Technologies
+Completed four Nmap-focused rooms:
 
-### Offensive Security
-- Reconnaissance
+- Nmap Live Host Discovery
+- Nmap Basic Port Scans
+- Nmap Advanced Port Scans
+- Nmap Post Port Scans
+
+**Topics:** Host Discovery, TCP/UDP Scanning, SYN Scan, TCP Connect Scan, Service Detection, OS Detection and NSE.
+
+### 🔴 Offensive Security & Web Security
+
+- Penetration Testing Frameworks
 - Content Discovery
 - Subdomain Enumeration
-- Authentication Testing
-- IDOR / Broken Access Control
-- Web Application Security
+- Authentication Bypass
+- IDOR
+- SQL Injection
 
-### Defensive Security
-- Log Analysis
-- Security Monitoring
-- Threat Detection
-- SIEM concepts
-- Incident Investigation
+**Topics:** Reconnaissance, Enumeration, Attack Surface Discovery, Authentication Testing and Web Application Security.
 
-### Tools
+### 🔵 Defensive Security & SOC
+
+- Investigating with ELK
+- SOC Metrics & Objectives
+- Defensive Toolsmith
+
+**Topics:** SIEM, Log Analysis, Security Monitoring, Threat Detection and Incident Investigation.
+
+## 🔧 Technical Skills & Tools
+
+**Network Security**
+- TCP/IP, DNS, HTTP/HTTPS, ARP
+- Firewalls, IDS/IPS, VPN
+- Network Reconnaissance and Port Scanning
+
+**Security Operations**
+- SOC Fundamentals
+- SIEM and Log Analysis
+- Incident Response Fundamentals
+- Threat Detection and Investigation
+
+**Tools**
 - Nmap
-- Gobuster
-- Dirsearch
-- ELK Stack
-- Kibana
 - Wireshark
-- Linux
-- Windows
-  ## 🎯 Career Focus
+- Splunk (currently studying)
+- ELK Stack / Kibana
+- Gobuster
+- CyberChef
+- Linux and Windows
 
-My current goal is to build a strong foundation in cybersecurity through continuous hands-on practice.
+**Scripting**
+- Python
+- Bash (fundamentals)
+
+## 🎯 Career Goals
 
 I'm particularly interested in:
 
-- 🛡️ SOC Analyst
-- 🔵 Blue Team
-- 🔴 Penetration Testing
-- 🌐 Network Security
-- 🔍 Security Operations
+- SOC Analyst / Security Analyst
+- Blue Team & Security Operations
+- Network Security
+- Ethical Hacking & Penetration Testing
+
 ## 📈 Learning Approach
 
-I believe cybersecurity skills are built through continuous practice.
+I believe cybersecurity skills are built through continuous learning and hands-on practice.
 
-This repository documents my progress through:
+This repository is a record of my progress, including technical notes, lab exercises, security investigations and practical projects carried out in controlled environments.
 
-- Hands-on labs
-- TryHackMe rooms
-- Technical write-ups
-- Networking studies
-- Security investigations
-- Personal projects
-- Continuous learning
-## 🚀 What's Next?
-
-Continue developing practical cybersecurity skills through:
-
-- Advanced TryHackMe labs
-- SOC and Blue Team exercises
-- Web application security
-- Network security
-- SIEM and log analysis
-- Penetration testing
-- Personal cybersecurity projects
-
+⭐ Always learning, practicing and improving.
 ---
 
-⭐ This repository is a work in progress and will be continuously updated as I learn and build new projects.
+
